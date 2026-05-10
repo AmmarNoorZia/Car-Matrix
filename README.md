@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CarMatrix — Online Rent-a-Car Management System
 
 CarMatrix is a full-stack rental platform with a defining **Community Car Sharing** layer:
@@ -184,7 +184,5 @@ Customer ──► booking flow ──► sp_CreateBooking
 
 ## ✦ License
 ISC — semester project, free to study and adapt.
-=======
 # Car-Matrix
 DB Project 
->>>>>>> 9f146cbe24a7238dd87f03e64cdd9a46e8af9c7d
